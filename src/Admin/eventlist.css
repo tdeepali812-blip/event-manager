@@ -1,0 +1,241 @@
+/* Container for the event list */
+.event-list {
+  padding: 40px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 30px auto;
+  animation: slideInUp 0.6s ease-in-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.event-list h2 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* Event item container */
+.event-item {
+  position: relative;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-left: 5px solid #667eea;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  list-style: none;
+}
+
+.event-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(102, 126, 234, 0.25);
+  border-left-color: #764ba2;
+}
+
+.event-item h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.event-item:hover h3 {
+  letter-spacing: 0.5px;
+}
+
+.event-item p {
+  color: #555;
+  font-size: 0.98rem;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.event-item p strong {
+  color: #333;
+  font-weight: 700;
+}
+
+/* Buttons Group (Edit/Delete) */
+.btn-group {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* General Button Styling */
+.edit-btn,
+.delete-btn,
+.save-btn,
+.cancel-btn {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Edit Button Styling */
+.edit-btn {
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+  color: white;
+}
+
+.edit-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(33, 150, 243, 0.4);
+}
+
+.edit-btn:active {
+  transform: translateY(-2px);
+}
+
+/* Delete Button Styling */
+.delete-btn {
+  background: linear-gradient(135deg, #F44336 0%, #D32F2F 100%);
+  color: white;
+}
+
+.delete-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(244, 67, 54, 0.4);
+}
+
+.delete-btn:active {
+  transform: translateY(-2px);
+}
+
+/* Save Button Styling */
+.save-btn {
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+  color: white;
+}
+
+.save-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(76, 175, 80, 0.4);
+}
+
+.save-btn:active {
+  transform: translateY(-2px);
+}
+
+/* Cancel Button Styling */
+.cancel-btn {
+  background: linear-gradient(135deg, #9E9E9E 0%, #757575 100%);
+  color: white;
+}
+
+.cancel-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(158, 158, 158, 0.4);
+}
+
+.cancel-btn:active {
+  transform: translateY(-2px);
+}
+
+/* Form Inputs (Edit Form) */
+.edit-form {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+  animation: slideDown 0.4s ease-in-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.edit-form input,
+.edit-form textarea {
+  margin-bottom: 15px;
+  padding: 12px 14px;
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+  background: #fff;
+}
+
+/* Error messages for validation */
+.error {
+  color: #f44336;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+/* Style for input field error */
+.error-input {
+  border: 2px solid #f44336 !important;
+  box-shadow: 0 0 0 4px rgba(244, 67, 54, 0.1);
+}
+
+/* For smooth form transitions */
+.edit-form {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.list-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
